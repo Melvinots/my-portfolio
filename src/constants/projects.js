@@ -9,8 +9,8 @@ export const projects = [
     githubUrl: "https://github.com/Melvinots/finance-tracker",
     demoUrl: null,
     description:
-      "A personal finance application for managing income, expenses, and monthly budgets. Features a dashboard for tracking transactions, monitoring spending, and reviewing budget performance.",
-    technologies: ["C#", "Blazor", "ASP.NET Core", "Entity Framework Core", "SQLite", "JWT"],
+      "Manage income, expenses, and monthly budgets, with a spending dashboard and CSV export. Built on a layered REST API with JWT authentication, per-user data scoping, and xUnit tests that run in CI.",
+    technologies: ["C#", "Blazor", "ASP.NET Core", "Entity Framework Core", "SQLite", "JWT", "xUnit", "Moq"],
   },
   {
     id: 2,

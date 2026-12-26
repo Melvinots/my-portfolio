@@ -4,8 +4,8 @@ export const skillGroups = [
     skills: ["C#", "SQL", "JavaScript", "Python"],
   },
   {
-    title: "Frameworks",
-    skills: ["ASP.NET Core", "Blazor", "React", "Django"],
+    title: "Frameworks & APIs",
+    skills: ["ASP.NET Core", "Entity Framework Core", "REST APIs", "Blazor", "React", "Django"],
   },
   {
     title: "Database & Reporting",

@@ -11,12 +11,20 @@ function About() {
             About Me
           </h2>
 
-        <p className="text-lg leading-relaxed text-gray-600">
-          I'm a Junior Software Developer at Thurston Software Solutions Inc., where I
-          handle backend deployments, production support, and SQL Server reporting for
-          enterprise applications. Outside work, I build web apps with Blazor and
-          React and I'm growing toward full-stack development.
-        </p>
+          <div className="space-y-4 text-lg leading-relaxed text-gray-600">
+            <p>
+              I like making things work. My favorite part of the job is debugging:
+              finding out why something broke, fixing it, and working out how to
+              keep it from happening again.
+            </p>
+
+            <p>
+              My day-to-day work has given me a solid base in SQL Server and
+              production operations. Next, I want to do more hands-on application
+              development, which is why I build full-stack apps with C# and Blazor
+              in my own time.
+            </p>
+          </div>
         </div>
 
         {/* Career Journey */}
@@ -53,6 +61,12 @@ function About() {
                     <p className="mt-1 text-xs font-medium text-gray-400">
                       {item.duration}
                     </p>
+
+                    {item.description && (
+                      <p className="mt-2 text-sm leading-relaxed text-gray-600">
+                        {item.description}
+                      </p>
+                    )}
                   </div>
                 </div>
               );

@@ -20,6 +20,11 @@ function Home() {
           Junior Software Developer
         </p>
 
+        <p className="mt-4 max-w-lg text-lg leading-relaxed text-gray-600">
+          I build and support .NET and SQL Server applications, from stored
+          procedures to production deployments.
+        </p>
+
         <div className="mt-8 flex flex-wrap gap-4">
           <a
             href="#projects"
@@ -58,7 +63,21 @@ function Home() {
                 <dt className="text-xs font-semibold uppercase tracking-widest text-[#213A57]">
                   {fact.label}
                 </dt>
-                <dd className="mt-1 text-gray-700">{fact.value}</dd>
+                <dd className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-gray-700">
+                  {fact.links
+                    ? fact.links.map((link) => (
+                        <a
+                          key={link.href}
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline decoration-gray-300 underline-offset-4 transition hover:text-[#213A57] hover:decoration-[#213A57]"
+                        >
+                          {link.label}
+                        </a>
+                      ))
+                    : fact.value}
+                </dd>
               </div>
             ))}
           </dl>
